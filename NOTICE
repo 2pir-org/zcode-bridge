@@ -1,0 +1,7 @@
+ZCode Bridge 1.0.0
+Copyright 2026 Михаил Спиридонов
+Самостоятельная реализация HTTP-сервера. GNU AGPL версии 3.
+Исторический проект адаптера DSH — kyle123740/dsh-zcode-cli-proxy
+(https://github.com/kyle123740/dsh-zcode-cli-proxy, GNU AGPL v3).
+Этот репозиторий не содержит его исходники, форк DSH или модификации клиента ZCode.
+Сервис не связан с разработчиками ZCode и Z.ai.

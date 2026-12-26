@@ -1,0 +1,16 @@
+{
+  "name": "zcode-bridge",
+  "version": "1.0.0",
+  "description": "Самостоятельный сервер с API OpenAI Chat Completions для Z.ai",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "private": true,
+  "repository": "https://github.com/2pir-org/zcode-bridge",
+  "engines": {
+    "node": ">=22.17"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "start": "node server.mjs"
+  }
+}
